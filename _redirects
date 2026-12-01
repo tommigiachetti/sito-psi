@@ -1,1 +1,3 @@
-/*   /index.html   200
+# Le vecchie pagine di prova portano alle pagine definitive
+/anteprima  /  301!
+/anteprima/*  /:splat  301!
