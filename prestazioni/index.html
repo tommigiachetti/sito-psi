@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://tgiachetti.it/prestazioni/">
+<title>Prestazioni | Tommaso Giachetti, psicologo a Torino</title>
+<meta name="description" content="Come lavoro: sostegno psicologico per bambin*, ragazz* e genitori, in studio a Torino e online. Aree di lavoro e svolgimento del colloquio.">
+<style>
+@font-face{font-family:"Montserrat";src:url("/fonts/montserrat.woff2") format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Open Sans";src:url("/fonts/opensans.woff2") format("woff2");font-weight:300 800;font-display:swap}
+:root{--blue:#05678F;--teal:#78C5BB;--bright:#00A998;--green:#E9F1DC;--link:#F5A742;--head:#333;--text:#4d4d4d}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:100px}
+body{margin:0;font:400 1.1rem/1.7 "Open Sans",system-ui,sans-serif;color:var(--text);background:#fff}
+h1,h2,h3,h4{font-family:"Montserrat",system-ui,sans-serif;color:var(--head);margin:0;line-height:1.2}
+a{color:var(--link)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 1.5rem}
+
+/* barra in alto */
+.hd{position:sticky;top:0;z-index:20;background:#fff;box-shadow:0 8px 14px -8px rgba(0,0,0,.3)}
+.hd-in{max-width:1500px;margin:0 auto;padding:0 1.5rem;height:92px;display:flex;align-items:center;justify-content:space-between}
+.logo{display:flex;align-items:center;gap:.9rem;text-decoration:none;font:600 1.3rem "Montserrat",sans-serif;color:#444}
+.dot{width:52px;height:52px;border-radius:50%;background:url("/monet.jpg") center/cover}
+.hd nav ul{list-style:none;margin:0;padding:0;display:flex;gap:2.1rem}
+.hd nav a{font:500 1.15rem "Montserrat",sans-serif;color:#666;text-decoration:none}
+.burger{display:none;background:none;border:0;padding:.5rem;cursor:pointer}
+.burger span{display:block;width:28px;height:3px;background:#555;margin:6px 0}
+
+.btn{display:inline-block;background:var(--blue);color:#fff;text-decoration:none;font:600 1.15rem/1.4 "Montserrat",sans-serif;letter-spacing:.14em;text-transform:uppercase;text-align:center;padding:1.2rem 3rem;border-radius:999px;box-shadow:0 14px 22px -10px rgba(5,103,143,.6)}
+.center{text-align:center;margin-top:3.5rem}
+
+/* parte alta con le ninfee */
+.hero{min-height:calc(100vh - 92px);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:4rem 1.5rem 7rem;
+background:linear-gradient(rgba(255,255,255,.5) 0%,rgba(255,255,255,.5) 70%,#fff 100%),url("/monet.jpg") center/cover}
+.hero h1{font-size:clamp(2.5rem,7vw,4.2rem);font-weight:700;color:#1f2a30}
+.hero p{font:700 clamp(1.3rem,3.6vw,2.2rem) "Open Sans",sans-serif;color:#1f2a30;margin:1rem 0 2.5rem}
+
+/* fascia verde chiaro con bordo curvo */
+.soft{position:relative;background:var(--green);padding:5.5rem 0 4rem;overflow:hidden}
+.soft::before{content:"";position:absolute;left:0;right:0;top:-1px;height:70px;background:#fff;border-radius:0 0 50% 50%/0 0 100% 100%}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:start;position:relative}
+.two h2{font-weight:700;font-size:2.2rem;margin-bottom:1.5rem}
+.two p{margin:0 0 1.3rem;font:400 1.2rem/1.95 "Open Sans",sans-serif}
+.img{width:min(100%,320px);aspect-ratio:4/3;border-radius:28px;background:url("/monet.jpg") 70% 85%/260%;margin-bottom:1.5rem}
+.sq{position:absolute;width:70px;height:70px;border:5px solid rgba(160,230,240,.55);border-radius:14px;transform:rotate(30deg)}
+
+/* schede */
+.card{background:#fff;color:var(--text);border-radius:16px;padding:1.6rem 2rem;margin:0 0 1.6rem;text-align:left;break-inside:avoid}
+.card summary{list-style:none;cursor:pointer;font:600 1.5rem "Montserrat",sans-serif;color:var(--head);display:flex;justify-content:space-between;align-items:center;gap:1rem}
+.card summary::-webkit-details-marker{display:none}
+.card summary::after{content:"+";width:26px;height:26px;border-radius:50%;background:#bbb;color:#fff;font:700 1.1rem/26px sans-serif;text-align:center;flex:none}
+.card[open] summary::after{content:"\2212"}
+.card p{margin:1rem 0 0;font:400 1.1rem/1.8 "Montserrat",sans-serif}
+
+/* aree di intervento */
+.aree{background:var(--teal);color:#fff;text-align:center;padding:5rem 0}
+.title{text-align:center;font-weight:500;font-size:clamp(2rem,6vw,3.3rem);margin-bottom:3rem}
+.aree .title{color:#fff}
+.aree .intro{font:400 1.45rem/2 "Montserrat",sans-serif;max-width:1100px;margin:0 auto 3.5rem}
+.masonry{column-count:3;column-gap:2rem}
+
+/* colloquio */
+.coll{padding:4rem 0 3rem}
+.coll .intro{font:400 1.45rem/2 "Montserrat",sans-serif;text-align:center;max-width:1180px;margin:0 auto 2.5rem}
+.item{display:grid;grid-template-columns:1fr 2fr;gap:2.5rem;align-items:center;margin-bottom:1.5rem}
+.item .img{margin:0 auto;width:min(100%,280px)}
+.item h3{font-weight:400;font-size:2rem;margin-bottom:.6rem;color:#222}
+.item p{margin:0;font:400 1.2rem/1.9 "Open Sans",sans-serif}
+.i1{background-position:15% 95%}.i2{background-position:85% 40%}.i3{background-position:45% 15%}
+
+/* domande frequenti */
+.faq{background:var(--bright);color:#fff;padding:5rem 0}
+.faq .title{color:#fff}
+.faq .cols{display:grid;grid-template-columns:1fr 1fr;gap:3rem}
+.faq h4{color:#fff;font-weight:600;font-size:1.6rem;margin-bottom:.8rem}
+.faq p{margin:0 0 2.5rem;font:400 1.15rem/2.1 "Open Sans",sans-serif}
+.faq a{font-weight:700}
+.faq a.btn{color:#fff;font-weight:600}
+
+/* contatti */
+.cont{padding:4rem 0;text-align:center}
+.row{display:flex;align-items:center;justify-content:center;gap:1.2rem;font:500 1.4rem "Montserrat",sans-serif;margin:1rem 0}
+.row svg{width:32px;height:32px;fill:var(--blue);flex:none}
+.cont h3{font-weight:700;font-size:1.7rem;margin:2.5rem 0 1rem}
+
+footer{background:#0A6B8D;color:#fff;text-align:center;padding:1.3rem 1.5rem;font:500 1.05rem "Montserrat",sans-serif}
+footer a{color:#F5A742}
+.up{position:fixed;right:0;bottom:2.5rem;width:60px;height:60px;background:#5f7078;opacity:.85;border-radius:6px 0 0 6px;display:flex;align-items:center;justify-content:center;text-decoration:none}
+.up svg{width:26px;height:26px;stroke:#fff;stroke-width:3;fill:none}
+
+@media (max-width:980px){
+  .burger{display:block}
+  .hd nav{display:none;position:absolute;top:92px;left:0;right:0;background:#fff;box-shadow:0 10px 14px -8px rgba(0,0,0,.3);padding:1rem 1.5rem 1.5rem}
+  .hd nav.open{display:block}
+  .hd nav ul{flex-direction:column;gap:1.2rem}
+  .two,.faq .cols,.item{grid-template-columns:1fr;gap:2rem}
+  .masonry{column-count:2}
+}
+@media (max-width:640px){
+  .masonry{column-count:1}
+  .logo{font-size:1.05rem}.dot{width:40px;height:40px}
+  .btn{padding:1.1rem 1.6rem;font-size:1rem;letter-spacing:.1em}
+  .row{font-size:1.15rem}.sq{display:none}
+}
+</style>
+</head>
+<body id="top">
+
+<header class="hd">
+  <div class="hd-in">
+    <a class="logo" href="/"><span class="dot"></span>Dott. Tommaso Giachetti</a>
+    <button class="burger" aria-label="Apri il menu" aria-expanded="false" onclick="var n=document.getElementById('menu');var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o)"><span></span><span></span><span></span></button>
+    <nav id="menu" aria-label="Menu principale">
+      <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/prestazioni/">Prestazioni</a></li>
+        <li><a href="/domande-frequenti/">Domande frequenti</a></li>
+        <li><a href="#contatti">Contatti</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<div class="hero">
+  <h1>Prestazioni</h1>
+  <p>Come lavoro, in studio e online</p>
+  <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSf2ZI0OUM-TmZXukaE3A8Egoxl517ys4eWG3sA5UlHrk0Gxow/viewform">Prenota il primo colloquio gratuito</a>
+</div>
+
+<div class="soft">
+  <span class="sq" style="right:6%;top:55%"></span>
+  <span class="sq" style="right:22%;bottom:4%"></span>
+  <div class="wrap two">
+    <div>
+      <h2>Sostegno psicologico</h2>
+      <div class="img" role="img" aria-label="Dettaglio delle Ninfee di Monet"></div>
+      <details class="card" open>
+        <summary>Compenso concordato insieme, in base alle possibilità di ciascuno</summary>
+        <p>Non esiste un tariffario fisso: il compenso viene concordato insieme, in base alle possibilità di ciascuno. Il primo colloquio è sempre gratuito.</p>
+      </details>
+      <p>Il sostegno psicologico è rivolto ad adulti e ragazzi, anche minorenni con il consenso di chi ne ha la tutela, che stanno vivendo un momento di difficoltà, di crisi o di cambiamento. È un percorso di ascolto e di confronto con lo psicologo, in cui dare parole a ciò che si vive, per orientarsi meglio e ritrovare le proprie risorse.</p>
+    </div>
+    <div>
+      <p>Alla base del lavoro c’è la relazione tra psicologo e persona: uno spazio in cui sentirsi ascoltati senza essere giudicati.</p>
+      <p>Da questo spazio si possono riconoscere emozioni e bisogni, scoprire le proprie risorse e affrontare con più serenità un periodo complicato.</p>
+    </div>
+  </div>
+  <div class="wrap" style="text-align:center;margin-top:3rem"><a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSf2ZI0OUM-TmZXukaE3A8Egoxl517ys4eWG3sA5UlHrk0Gxow/viewform">Prenota</a></div>
+</div>
+
+<section class="aree" id="aree">
+  <div class="wrap">
+    <h2 class="title">Aree di lavoro</h2>
+    <p class="intro">Le difficoltà psicologiche più comuni: forme di disagio che possono incidere sul benessere, sulle relazioni e sulla vita di ogni giorno.</p>
+    <div class="masonry">
+      <details class="card" open><summary>Ansia</summary><p>L’ansia è una risposta naturale di fronte a ciò che preoccupa o minaccia. Diventa un problema quando è molto intensa o costante e comincia a limitare il lavoro, le relazioni e le giornate.</p></details>
+      <details class="card" open><summary>Stress</summary><p>È la tensione che si accumula quando le richieste superano le risorse disponibili. Può farsi sentire con stanchezza, irritabilità, difficoltà di concentrazione, disturbi del sonno o dolori fisici.</p></details>
+      <details class="card" open><summary>Attacchi di panico</summary><p>Episodi improvvisi di paura intensa, con battito accelerato, respiro corto, vertigini o sensazione di perdere il controllo. Passano in pochi minuti, ma il timore che ritornino può condizionare molte scelte.</p></details>
+      <details class="card" open><summary>Depressione e tristezza</summary><p>Una tristezza che dura nel tempo, accompagnata da stanchezza, perdita di interesse e di energie, senso di vuoto. Chiedere aiuto è un primo passo importante.</p></details>
+      <details class="card" open><summary>Lutto</summary><p>La perdita di una persona cara, o la fine di un legame importante, è un dolore che ciascuno attraversa con tempi propri. Uno spazio di ascolto aiuta a non restare soli con ciò che si prova.</p></details>
+      <details class="card" open><summary>Autostima</summary><p>Sentirsi sempre inadeguati o non all’altezza influenza scelte e relazioni. Si può lavorare per riconoscere i propri limiti, ma anche le proprie risorse.</p></details>
+      <details class="card"><summary>Difficoltà relazionali</summary><p>Conflitti, incomprensioni, solitudine o dipendenza dagli altri: le relazioni in famiglia, in coppia, con gli amici o al lavoro possono diventare fonte di sofferenza.</p></details>
+      <details class="card"><summary>Eventi traumatici</summary><p>Esperienze che sopraffanno, come incidenti, perdite improvvise o episodi di violenza, possono lasciare tracce: ricordi che tornano, incubi, stato di allerta costante, difficoltà a sentirsi al sicuro.</p></details>
+      <details class="card"><summary>Momenti di crisi e cambiamento</summary><p>Una separazione, la perdita del lavoro, un trasloco, un passaggio d’età: i grandi cambiamenti possono far perdere i punti di riferimento e richiedere un tempo di riflessione.</p></details>
+    </div>
+    <p class="center" style="margin-top:2rem"><a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSf2ZI0OUM-TmZXukaE3A8Egoxl517ys4eWG3sA5UlHrk0Gxow/viewform">Altro da raccontare? Contattami</a></p>
+  </div>
+</section>
+
+<section class="coll">
+  <div class="wrap">
+    <h2 class="title">Il colloquio psicologico</h2>
+    <p class="intro">Il colloquio è lo strumento principale del mio lavoro: un incontro in cui due persone si ascoltano e costruiscono insieme degli obiettivi.</p>
+    <div class="item"><div class="img i1" role="img" aria-label="Dettaglio delle Ninfee di Monet"></div><div><h3>Domande e contenuti</h3><p>Può capitare che ti faccia delle domande, ma sei tu a portare i temi. Quando serve, guido il dialogo verso gli obiettivi che abbiamo concordato.</p></div></div>
+    <div class="item"><div class="img i2" role="img" aria-label="Dettaglio delle Ninfee di Monet"></div><div><h3>Andamento dell’incontro</h3><p>Ti aiuto a mettere a fuoco pensieri, emozioni e comportamenti che porti, e a dare loro un senso, o andare oltre il senso, con i tempi che servono.</p></div></div>
+    <div class="item"><div class="img i3" role="img" aria-label="Dettaglio delle Ninfee di Monet"></div><div><h3>Dove può portare</h3><p>Con il tempo si arriva a una conoscenza più chiara di sé e delle proprie risorse, utile per affrontare i momenti difficili.</p></div></div>
+    <p class="center" style="margin-top:2rem"><a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSf2ZI0OUM-TmZXukaE3A8Egoxl517ys4eWG3sA5UlHrk0Gxow/viewform">Prenota il primo colloquio gratuito</a></p>
+  </div>
+</section>
+
+<section class="faq">
+  <div class="wrap">
+    <h2 class="title">Domande frequenti</h2>
+    <div class="cols">
+      <div>
+        <h4>Perché rivolgersi a uno psicologo?</h4>
+        <p>Quando le difficoltà si accumulano, può essere utile avere uno spazio di ascolto dedicato, con una figura formata per accompagnare le persone nei momenti di crisi e verso una maggiore comprensione e accettazione di sé. Prima di iniziare, è sempre opportuno verificare che il professionista sia iscritto all’albo, dal sito dell’<a href="https://www.ordinepsicologi.piemonte.it/">Ordine degli Psicologi del Piemonte</a>.</p>
+      </div>
+      <div>
+        <h4>Quanti incontri servono?</h4>
+        <p>Non c’è un numero stabilito: dipende dalla persona, dalla richiesta e da come procede il percorso.</p>
+        <h4>Gli incontri sono riservati?</h4>
+        <p>Sì. Lo psicologo è tenuto al segreto professionale (art. 11 del <a href="https://www.psy.it/codice-deontologico-degli-psicologi-italiani">Codice Deontologico</a>), con le sole eccezioni previste dalla legge.</p>
+      </div>
+    </div>
+    <p class="center" style="margin-top:1rem"><a class="btn" href="/domande-frequenti/">Altre domande? Leggi la lista completa</a></p>
+  </div>
+</section>
+
+<section class="cont" id="contatti">
+  <div class="wrap">
+    <h2 class="title">Contatti</h2>
+    <div class="row"><span aria-hidden="true">📞</span><a href="tel:+393386684615" style="color:inherit;text-decoration:none">+39 338 6684615</a></div>
+    <p style="margin:.3rem 0 0;font:500 1.25rem 'Montserrat',sans-serif">oppure <a href="https://docs.google.com/forms/d/e/1FAIpQLSf2ZI0OUM-TmZXukaE3A8Egoxl517ys4eWG3sA5UlHrk0Gxow/viewform">compila il modulo di contatto</a></p>
+    <h3>Studio di Torino, zona Piazza Bernini</h3>
+    <div class="row"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22C6 15 4.5 12 4.5 9a7.5 7.5 0 0 1 15 0c0 3-1.5 6-7.5 13zm0-10a3 3 0 1 0 0-6 3 3 0 0 0 0 6z" fill-rule="evenodd"/></svg><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Via+Morghen+19%2C+Torino">Via Morghen 19, Torino</a></div>
+  </div>
+</section>
+
+<footer>Dott. Tommaso Giachetti, psicologo · Iscritto all’Ordine degli Psicologi del Piemonte n° 12150 · P.IVA 13288090015<br>© 2026 Tutti i diritti riservati. <a href="/privacy/">Privacy</a></footer>
+
+<a class="up" href="#top" aria-label="Torna su"><svg viewBox="0 0 24 24"><path d="M5 15l7-7 7 7"/></svg></a>
+
+</body>
+</html>
