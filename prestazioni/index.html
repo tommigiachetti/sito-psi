@@ -3,6 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="canonical" href="https://tgiachetti.it/prestazioni/">
 <title>Prestazioni | Tommaso Giachetti, psicologo a Torino</title>
 <meta name="description" content="Come lavoro: sostegno psicologico per bambin*, ragazz* e genitori, in studio a Torino e online. Aree di lavoro e svolgimento del colloquio.">
@@ -103,6 +106,14 @@ footer a{color:#F5A742}
   .btn{padding:1.1rem 1.6rem;font-size:1rem;letter-spacing:.1em}
   .row{font-size:1.15rem}.sq{display:none}
 }
+
+@media (max-width:1320px){.hd nav ul{gap:1.3rem}.hd nav a{font-size:1rem}.logo{font-size:1.1rem}}
+@media (max-width:1200px){
+  .burger{display:block}
+  .hd nav{display:none;position:absolute;top:92px;left:0;right:0;background:#fff;box-shadow:0 10px 14px -8px rgba(0,0,0,.3);padding:1rem 1.5rem 1.5rem}
+  .hd nav.open{display:block}
+  .hd nav ul{flex-direction:column;gap:1.2rem}
+}
 </style>
 </head>
 <body id="top">
@@ -111,12 +122,15 @@ footer a{color:#F5A742}
   <div class="hd-in">
     <a class="logo" href="/"><span class="dot"></span>Dott. Tommaso Giachetti</a>
     <button class="burger" aria-label="Apri il menu" aria-expanded="false" onclick="var n=document.getElementById('menu');var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o)"><span></span><span></span><span></span></button>
-    <nav id="menu" aria-label="Menu principale">
+    <nav id="menu" aria-label="Menu principale" onclick="this.classList.remove('open')">
       <ul>
         <li><a href="/">Home</a></li>
-        <li><a href="/prestazioni/">Prestazioni</a></li>
+        <li><a href="/#chi-sono">Chi sono</a></li>
+        <li><a href="/#aree">Aree di lavoro</a></li>
+        <li><a href="/prestazioni/" aria-current="page">Prestazioni</a></li>
+        <li><a href="/online/">Online</a></li>
         <li><a href="/domande-frequenti/">Domande frequenti</a></li>
-        <li><a href="#contatti">Contatti</a></li>
+        <li><a href="/contatti/">Contatti</a></li>
       </ul>
     </nav>
   </div>
@@ -125,7 +139,7 @@ footer a{color:#F5A742}
 <div class="hero">
   <h1>Prestazioni</h1>
   <p>Come lavoro, in studio e online</p>
-  <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSf2ZI0OUM-TmZXukaE3A8Egoxl517ys4eWG3sA5UlHrk0Gxow/viewform">Prenota il primo colloquio gratuito</a>
+  <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSf2ZI0OUM-TmZXukaE3A8Egoxl517ys4eWG3sA5UlHrk0Gxow/viewform" target="_blank" rel="noopener noreferrer">Prenota il primo colloquio gratuito</a>
 </div>
 
 <div class="soft">
@@ -146,7 +160,7 @@ footer a{color:#F5A742}
       <p>Da questo spazio si possono riconoscere emozioni e bisogni, scoprire le proprie risorse e affrontare con più serenità un periodo complicato.</p>
     </div>
   </div>
-  <div class="wrap" style="text-align:center;margin-top:3rem"><a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSf2ZI0OUM-TmZXukaE3A8Egoxl517ys4eWG3sA5UlHrk0Gxow/viewform">Prenota</a></div>
+  <div class="wrap" style="text-align:center;margin-top:3rem"><a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSf2ZI0OUM-TmZXukaE3A8Egoxl517ys4eWG3sA5UlHrk0Gxow/viewform" target="_blank" rel="noopener noreferrer">Prenota</a></div>
 </div>
 
 <section class="aree" id="aree">
@@ -164,7 +178,7 @@ footer a{color:#F5A742}
       <details class="card"><summary>Eventi traumatici</summary><p>Esperienze che sopraffanno, come incidenti, perdite improvvise o episodi di violenza, possono lasciare tracce: ricordi che tornano, incubi, stato di allerta costante, difficoltà a sentirsi al sicuro.</p></details>
       <details class="card"><summary>Momenti di crisi e cambiamento</summary><p>Una separazione, la perdita del lavoro, un trasloco, un passaggio d’età: i grandi cambiamenti possono far perdere i punti di riferimento e richiedere un tempo di riflessione.</p></details>
     </div>
-    <p class="center" style="margin-top:2rem"><a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSf2ZI0OUM-TmZXukaE3A8Egoxl517ys4eWG3sA5UlHrk0Gxow/viewform">Altro da raccontare? Contattami</a></p>
+    <p class="center" style="margin-top:2rem"><a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSf2ZI0OUM-TmZXukaE3A8Egoxl517ys4eWG3sA5UlHrk0Gxow/viewform" target="_blank" rel="noopener noreferrer">Altro da raccontare? Contattami</a></p>
   </div>
 </section>
 
@@ -175,7 +189,7 @@ footer a{color:#F5A742}
     <div class="item"><div class="img i1" role="img" aria-label="Dettaglio delle Ninfee di Monet"></div><div><h3>Domande e contenuti</h3><p>Può capitare che ti faccia delle domande, ma sei tu a portare i temi. Quando serve, guido il dialogo verso gli obiettivi che abbiamo concordato.</p></div></div>
     <div class="item"><div class="img i2" role="img" aria-label="Dettaglio delle Ninfee di Monet"></div><div><h3>Andamento dell’incontro</h3><p>Ti aiuto a mettere a fuoco pensieri, emozioni e comportamenti che porti, e a dare loro un senso, o andare oltre il senso, con i tempi che servono.</p></div></div>
     <div class="item"><div class="img i3" role="img" aria-label="Dettaglio delle Ninfee di Monet"></div><div><h3>Dove può portare</h3><p>Con il tempo si arriva a una conoscenza più chiara di sé e delle proprie risorse, utile per affrontare i momenti difficili.</p></div></div>
-    <p class="center" style="margin-top:2rem"><a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSf2ZI0OUM-TmZXukaE3A8Egoxl517ys4eWG3sA5UlHrk0Gxow/viewform">Prenota il primo colloquio gratuito</a></p>
+    <p class="center" style="margin-top:2rem"><a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSf2ZI0OUM-TmZXukaE3A8Egoxl517ys4eWG3sA5UlHrk0Gxow/viewform" target="_blank" rel="noopener noreferrer">Prenota il primo colloquio gratuito</a></p>
   </div>
 </section>
 
@@ -185,13 +199,13 @@ footer a{color:#F5A742}
     <div class="cols">
       <div>
         <h4>Perché rivolgersi a uno psicologo?</h4>
-        <p>Quando le difficoltà si accumulano, può essere utile avere uno spazio di ascolto dedicato, con una figura formata per accompagnare le persone nei momenti di crisi e verso una maggiore comprensione e accettazione di sé. Prima di iniziare, è sempre opportuno verificare che il professionista sia iscritto all’albo, dal sito dell’<a href="https://www.ordinepsicologi.piemonte.it/">Ordine degli Psicologi del Piemonte</a>.</p>
+        <p>Quando le difficoltà si accumulano, può essere utile avere uno spazio di ascolto dedicato, con una figura formata per accompagnare le persone nei momenti di crisi e verso una maggiore comprensione e accettazione di sé. Prima di iniziare, è sempre opportuno verificare che il professionista sia iscritto all’albo, dal sito dell’<a href="https://www.ordinepsicologi.piemonte.it/" target="_blank" rel="noopener noreferrer">Ordine degli Psicologi del Piemonte</a>.</p>
       </div>
       <div>
         <h4>Quanti incontri servono?</h4>
         <p>Non c’è un numero stabilito: dipende dalla persona, dalla richiesta e da come procede il percorso.</p>
         <h4>Gli incontri sono riservati?</h4>
-        <p>Sì. Lo psicologo è tenuto al segreto professionale (art. 11 del <a href="https://www.psy.it/codice-deontologico-degli-psicologi-italiani">Codice Deontologico</a>), con le sole eccezioni previste dalla legge.</p>
+        <p>Sì. Lo psicologo è tenuto al segreto professionale (art. 11 del <a href="https://www.psy.it/codice-deontologico-degli-psicologi-italiani" target="_blank" rel="noopener noreferrer">Codice Deontologico</a>), con le sole eccezioni previste dalla legge.</p>
       </div>
     </div>
     <p class="center" style="margin-top:1rem"><a class="btn" href="/domande-frequenti/">Altre domande? Leggi la lista completa</a></p>
@@ -202,9 +216,9 @@ footer a{color:#F5A742}
   <div class="wrap">
     <h2 class="title">Contatti</h2>
     <div class="row"><span aria-hidden="true">📞</span><a href="tel:+393386684615" style="color:inherit;text-decoration:none">+39 338 6684615</a></div>
-    <p style="margin:.3rem 0 0;font:500 1.25rem 'Montserrat',sans-serif">oppure <a href="https://docs.google.com/forms/d/e/1FAIpQLSf2ZI0OUM-TmZXukaE3A8Egoxl517ys4eWG3sA5UlHrk0Gxow/viewform">compila il modulo di contatto</a></p>
+    <p style="margin:.3rem 0 0;font:500 1.25rem 'Montserrat',sans-serif">oppure <a href="https://docs.google.com/forms/d/e/1FAIpQLSf2ZI0OUM-TmZXukaE3A8Egoxl517ys4eWG3sA5UlHrk0Gxow/viewform" target="_blank" rel="noopener noreferrer">compila il modulo di contatto</a></p>
     <h3>Studio di Torino, zona Piazza Bernini</h3>
-    <div class="row"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22C6 15 4.5 12 4.5 9a7.5 7.5 0 0 1 15 0c0 3-1.5 6-7.5 13zm0-10a3 3 0 1 0 0-6 3 3 0 0 0 0 6z" fill-rule="evenodd"/></svg><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Via+Morghen+19%2C+Torino">Via Morghen 19, Torino</a></div>
+    <div class="row"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22C6 15 4.5 12 4.5 9a7.5 7.5 0 0 1 15 0c0 3-1.5 6-7.5 13zm0-10a3 3 0 1 0 0-6 3 3 0 0 0 0 6z" fill-rule="evenodd"/></svg><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Via+Morghen+19%2C+Torino" target="_blank" rel="noopener noreferrer">Via Morghen 19, Torino</a></div>
   </div>
 </section>
 

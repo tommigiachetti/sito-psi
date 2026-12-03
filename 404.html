@@ -3,6 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="robots" content="noindex">
 <title>Pagina non trovata | Tommaso Giachetti, psicologo a Torino</title>
 <style>
@@ -45,6 +48,14 @@ footer a{color:#F5A742}
   .hd nav ul{flex-direction:column;gap:1.2rem}
 }
 @media (max-width:560px){.logo{font-size:1.05rem}.dot{width:40px;height:40px}}
+
+@media (max-width:1320px){.hd nav ul{gap:1.3rem}.hd nav a{font-size:1rem}.logo{font-size:1.1rem}}
+@media (max-width:1200px){
+  .burger{display:block}
+  .hd nav{display:none;position:absolute;top:92px;left:0;right:0;background:#fff;box-shadow:0 10px 14px -8px rgba(0,0,0,.3);padding:1rem 1.5rem 1.5rem}
+  .hd nav.open{display:block}
+  .hd nav ul{flex-direction:column;gap:1.2rem}
+}
 </style>
 </head>
 <body>
@@ -53,9 +64,11 @@ footer a{color:#F5A742}
   <div class="hd-in">
     <a class="logo" href="/"><span class="dot"></span>Dott. Tommaso Giachetti</a>
     <button class="burger" aria-label="Apri il menu" aria-expanded="false" onclick="var n=document.getElementById('menu');var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o)"><span></span><span></span><span></span></button>
-    <nav id="menu" aria-label="Menu principale">
+    <nav id="menu" aria-label="Menu principale" onclick="this.classList.remove('open')">
       <ul>
         <li><a href="/">Home</a></li>
+        <li><a href="/#chi-sono">Chi sono</a></li>
+        <li><a href="/#aree">Aree di lavoro</a></li>
         <li><a href="/prestazioni/">Prestazioni</a></li>
         <li><a href="/online/">Online</a></li>
         <li><a href="/domande-frequenti/">Domande frequenti</a></li>
