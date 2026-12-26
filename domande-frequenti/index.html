@@ -3,6 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="canonical" href="https://tgiachetti.it/domande-frequenti/">
 <title>Domande frequenti | Tommaso Giachetti, psicologo a Torino</title>
 <meta name="description" content="Le risposte alle domande più comuni prima di iniziare un percorso con uno psicologo: frequenza degli incontri, riservatezza, costi, online, minori e genitori.">
@@ -31,7 +34,7 @@ a{color:#A8610F}
 
 .hero{min-height:calc(68vh);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:4rem 1.5rem 7rem;
 background:linear-gradient(rgba(255,255,255,.5) 0%,rgba(255,255,255,.5) 70%,#fff 100%),url("/monet.jpg") center/cover}
-.hero h1{font-size:clamp(2.3rem,7vw,4.2rem);font-weight:700;color:#1f2a30}
+.hero h1{margin-bottom:2.5rem;font-size:clamp(2.3rem,7vw,4.2rem);font-weight:700;color:#1f2a30}
 .hero p{font:700 clamp(1.2rem,3.4vw,2.2rem) "Open Sans",sans-serif;color:#1f2a30;margin:1rem 0 2.5rem}
 
 /* fascia verde acqua con bordo curvo */
@@ -72,6 +75,13 @@ footer a{color:#F5A742}
   .btn{padding:1.1rem 1.6rem;font-size:1rem;letter-spacing:.1em}
   .row{font-size:1.15rem}
 }
+@media (max-width:1320px){.hd nav ul{gap:1.3rem}.hd nav a{font-size:1rem}.logo{font-size:1.1rem}}
+@media (max-width:1200px){
+  .burger{display:block}
+  .hd nav{display:none;position:absolute;top:92px;left:0;right:0;background:#fff;box-shadow:0 10px 14px -8px rgba(0,0,0,.3);padding:1rem 1.5rem 1.5rem}
+  .hd nav.open{display:block}
+  .hd nav ul{flex-direction:column;gap:1.2rem}
+}
 </style>
 </head>
 <body id="top">
@@ -80,13 +90,15 @@ footer a{color:#F5A742}
   <div class="hd-in">
     <a class="logo" href="/"><span class="dot"></span>Dott. Tommaso Giachetti</a>
     <button class="burger" aria-label="Apri il menu" aria-expanded="false" onclick="var n=document.getElementById('menu');var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o)"><span></span><span></span><span></span></button>
-    <nav id="menu" aria-label="Menu principale">
+    <nav id="menu" aria-label="Menu principale" onclick="this.classList.remove('open')">
       <ul>
         <li><a href="/">Home</a></li>
+        <li><a href="/#chi-sono">Chi sono</a></li>
+        <li><a href="/#aree">Aree di lavoro</a></li>
         <li><a href="/prestazioni/">Prestazioni</a></li>
         <li><a href="/online/">Online</a></li>
         <li><a href="/domande-frequenti/" aria-current="page">Domande frequenti</a></li>
-        <li><a href="#contatti">Contatti</a></li>
+        <li><a href="/contatti/">Contatti</a></li>
       </ul>
     </nav>
   </div>
@@ -94,8 +106,7 @@ footer a{color:#F5A742}
 
 <div class="hero">
   <h1>Domande frequenti</h1>
-  <p>Le risposte prima di iniziare</p>
-  <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSf2ZI0OUM-TmZXukaE3A8Egoxl517ys4eWG3sA5UlHrk0Gxow/viewform">Scrivimi se hai una domanda</a>
+  <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSf2ZI0OUM-TmZXukaE3A8Egoxl517ys4eWG3sA5UlHrk0Gxow/viewform" target="_blank" rel="noopener noreferrer">Scrivimi se hai una domanda</a>
 </div>
 
 <div class="band">
@@ -103,33 +114,33 @@ footer a{color:#F5A742}
     <div>
       <h2>Domande sullo psicologo</h2>
       <details class="card" open><summary>Posso interrompere il percorso quando voglio?</summary><p>Sì, in qualsiasi momento e per qualsiasi motivo. Se te la senti, vale la pena parlarne prima in seduta: capire che cosa ha spinto la decisione è utile, qualunque scelta tu faccia.</p></details>
-      <details class="card" open><summary>Con che frequenza ci si vede?</summary><p>Frequenza e durata degli incontri si concordano insieme, in base alle esigenze e alle possibilità di ciascuno.</p></details>
+      <details class="card" open><summary>Con che frequenza ci si vede?</summary><p>La frequenza degli incontri si concorda insieme, in base alle esigenze e alle possibilità di ciascuno.</p></details>
+      <details class="card" open><summary>Quanto dura una seduta?</summary><p>Non c’è una durata fissa. La seduta si conclude quando emerge un punto importante, che permette di guardare in modo nuovo ciò che si sta dicendo e su cui continuare a riflettere. In genere è utile tenersi liberi almeno quaranta minuti.</p></details>
       <details class="card" open><summary>Quanti incontri servono?</summary><p>Non esiste un numero stabilito: dipende dalla persona, dalla richiesta e da come procede il percorso. Dopo i primi colloqui è più facile farsi un’idea.</p></details>
-      <details class="card" open><summary>Lo psicologo prende appunti?</summary><p>Può capitare, per tenere traccia di ciò che è importante. Gli appunti sono custoditi con cura e coperti dal segreto professionale.</p></details>
-      <details class="card" open><summary>Perché rivolgersi a uno psicologo?</summary><p>Quando le difficoltà si accumulano, può essere utile avere uno spazio di ascolto dedicato, con una figura formata per accompagnare le persone nei momenti di crisi e verso una maggiore comprensione e accettazione di sé. Prima di iniziare, è sempre opportuno verificare che il professionista sia iscritto all’albo, dal sito dell’<a href="https://www.ordinepsicologi.piemonte.it/">Ordine degli Psicologi del Piemonte</a>. Trovi le attività descritte nella pagina <a href="/prestazioni/">Prestazioni</a>.</p></details>
+      <details class="card" open><summary>Perché rivolgersi a uno psicologo?</summary><p>Quando le difficoltà si accumulano, può essere utile avere uno spazio di ascolto dedicato, con una figura formata per accompagnare le persone nei momenti di crisi e verso una maggiore comprensione e accettazione di sé. Prima di iniziare, è sempre opportuno verificare che il professionista sia iscritto all’albo, dal sito dell’<a href="https://www.ordinepsicologi.piemonte.it/" target="_blank" rel="noopener noreferrer">Ordine degli Psicologi del Piemonte</a>. Trovi le attività descritte nella pagina <a href="/prestazioni/">Prestazioni</a>.</p></details>
     </div>
     <div>
       <h2>Domande sul servizio</h2>
-      <details class="card" open><summary>Quanto costa un incontro?</summary><p>Non esiste un tariffario fisso: il compenso viene concordato insieme, in base alle possibilità di ciascuno. Il primo colloquio è sempre gratuito.</p></details>
+      <details class="card" open><summary>Quanto costa un incontro?</summary><p>Non esiste un tariffario fisso: il compenso viene concordato insieme, in base alle possibilità di ciascuno.</p></details>
       <details class="card" open><summary>Si può fare anche online?</summary><p>Sì. Oltre che in presenza a Torino, in via Morghen 19 (zona Piazza Bernini), è possibile incontrarsi online. Trovi i dettagli nella pagina <a href="/online/">Online</a>.</p></details>
       <details class="card" open><summary>Le spese per lo psicologo si possono detrarre?</summary><p>Le prestazioni psicologiche rientrano tra le spese sanitarie detraibili nella dichiarazione dei redditi. Per le regole aggiornate conviene controllare sul sito dell’Agenzia delle Entrate o chiedere al proprio commercialista.</p></details>
       <details class="card" open><summary>Lo psicologo prescrive farmaci?</summary><p>No. Se lo ritiene utile, può suggerire un consulto con uno psichiatra, che valuterà l’eventuale terapia farmacologica.</p></details>
       <details class="card" open><summary>Devo avvisare il medico di base?</summary><p>Non è necessario. In alcuni casi lo psicologo può consigliare una visita medica per escludere cause organiche.</p></details>
-      <details class="card" open><summary>Gli incontri sono riservati?</summary><p>Sì. Lo psicologo è tenuto al segreto professionale (art. 11 del <a href="https://www.psy.it/codice-deontologico-degli-psicologi-italiani">Codice Deontologico degli Psicologi Italiani</a>), con le sole eccezioni previste dalla legge.</p></details>
+      <details class="card" open><summary>Gli incontri sono riservati?</summary><p>Sì. Lo psicologo è tenuto al segreto professionale (art. 11 del <a href="https://www.psy.it/codice-deontologico-degli-psicologi-italiani" target="_blank" rel="noopener noreferrer">Codice Deontologico degli Psicologi Italiani</a>), con le sole eccezioni previste dalla legge.</p></details>
       <details class="card" open><summary>Per un minore serve il consenso dei genitori?</summary><p>Di norma sì: serve il consenso di chi esercita la responsabilità genitoriale, in genere entrambi i genitori.</p></details>
       <details class="card" open><summary>Che cosa viene riferito ai genitori?</summary><p>Lo spazio di bambin* e ragazz* è tutelato dal segreto professionale. Il modo in cui condividere con i genitori ciò che è utile si concorda fin dall’inizio, in modo che nessuno si senta escluso.</p></details>
     </div>
   </div>
-  <p class="center" style="margin-top:1rem"><a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSf2ZI0OUM-TmZXukaE3A8Egoxl517ys4eWG3sA5UlHrk0Gxow/viewform">Hai altre domande? Scrivimi</a></p>
+  <p class="center" style="margin-top:1rem"><a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSf2ZI0OUM-TmZXukaE3A8Egoxl517ys4eWG3sA5UlHrk0Gxow/viewform" target="_blank" rel="noopener noreferrer">Hai altre domande? Scrivimi</a></p>
 </div>
 
 <section class="cont" id="contatti">
   <div class="wrap">
     <h2 class="title">Contatti</h2>
     <div class="row"><span aria-hidden="true">📞</span><a href="tel:+393386684615" style="color:inherit;text-decoration:none">+39 338 6684615</a></div>
-    <p style="margin:.3rem 0 0;font:500 1.25rem 'Montserrat',sans-serif">oppure <a href="https://docs.google.com/forms/d/e/1FAIpQLSf2ZI0OUM-TmZXukaE3A8Egoxl517ys4eWG3sA5UlHrk0Gxow/viewform">compila il modulo di contatto</a></p>
+    <p style="margin:.3rem 0 0;font:500 1.25rem 'Montserrat',sans-serif">oppure <a href="https://docs.google.com/forms/d/e/1FAIpQLSf2ZI0OUM-TmZXukaE3A8Egoxl517ys4eWG3sA5UlHrk0Gxow/viewform" target="_blank" rel="noopener noreferrer">compila il modulo di contatto</a></p>
     <h3>Studio di Torino, zona Piazza Bernini</h3>
-    <div class="row"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22C6 15 4.5 12 4.5 9a7.5 7.5 0 0 1 15 0c0 3-1.500 6-7.500 13zm0-10a3 3 0 1 0 0-6 3 3 0 0 0 0 6z" fill-rule="evenodd"/></svg><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Via+Morghen+19%2C+Torino">Via Morghen 19, Torino</a></div>
+    <div class="row"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22C6 15 4.5 12 4.5 9a7.5 7.5 0 0 1 15 0c0 3-1.500 6-7.500 13zm0-10a3 3 0 1 0 0-6 3 3 0 0 0 0 6z" fill-rule="evenodd"/></svg><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Via+Morghen+19%2C+Torino" target="_blank" rel="noopener noreferrer">Via Morghen 19, Torino</a></div>
   </div>
 </section>
 
