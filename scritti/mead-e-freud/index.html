@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="canonical" href="https://tgiachetti.it/scritti/mead-e-freud/">
+<title>George Mead e Sigmund Freud: capire cos’è utile | Tommaso Giachetti</title>
+<meta name="description" content="Dalla massima pragmatica di Peirce al modo in cui Mead e Freud pensano il significato.">
+<style>
+@font-face{font-family:"Montserrat";src:url("/fonts/montserrat.woff2") format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Open Sans";src:url("/fonts/opensans.woff2") format("woff2");font-weight:300 800;font-display:swap}
+:root{--blue:#05678F;--green:#E9F1DC;--head:#333;--text:#4d4d4d}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:100px}
+body{margin:0;font:400 1.1rem/1.7 "Open Sans",system-ui,sans-serif;color:var(--text);background:#fff}
+h1,h2,h3{font-family:"Montserrat",system-ui,sans-serif;color:var(--head);margin:0;line-height:1.2}
+a{color:#A8610F}
+.wrap{max-width:1180px;margin:0 auto;padding:0 1.5rem;position:relative}
+
+.hd{position:sticky;top:0;z-index:20;background:#fff;box-shadow:0 8px 14px -8px rgba(0,0,0,.3)}
+.hd-in{max-width:1500px;margin:0 auto;padding:0 1.5rem;height:92px;display:flex;align-items:center;justify-content:space-between}
+.logo{display:flex;align-items:center;gap:.9rem;text-decoration:none;font:600 1.3rem "Montserrat",sans-serif;color:#444}
+.dot{width:52px;height:52px;border-radius:50%;background:url("/monet.jpg") center/cover}
+.hd nav ul{list-style:none;margin:0;padding:0;display:flex;gap:2.1rem}
+.hd nav a{font:500 1.15rem "Montserrat",sans-serif;color:#666;text-decoration:none}
+.burger{display:none;background:none;border:0;padding:.5rem;cursor:pointer}
+.burger span{display:block;width:28px;height:3px;background:#555;margin:6px 0}
+
+.btn{display:inline-block;background:var(--blue);color:#fff;text-decoration:none;font:600 1.15rem/1.4 "Montserrat",sans-serif;letter-spacing:.14em;text-transform:uppercase;text-align:center;padding:1.2rem 3rem;border-radius:999px;box-shadow:0 14px 22px -10px rgba(5,103,143,.6)}
+.center{text-align:center;margin-top:3rem}
+
+.hero{min-height:calc(100vh - 92px);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:4rem 1.5rem 7rem;
+background:linear-gradient(rgba(255,255,255,.5) 0%,rgba(255,255,255,.5) 70%,#fff 100%),url("/monet.jpg") center/cover}
+.hero h1{font-size:clamp(2.5rem,7vw,4.2rem);font-weight:700;color:#1f2a30}
+.hero p{font:700 clamp(1.3rem,3.6vw,2.2rem) "Open Sans",sans-serif;color:#1f2a30;margin:1rem 0 2.5rem}
+
+.soft{position:relative;background:var(--green);padding:6rem 0 5rem;text-align:center;overflow:hidden}
+.soft::before{content:"";position:absolute;left:0;right:0;top:-1px;height:70px;background:#fff;border-radius:0 0 50% 50%/0 0 100% 100%}
+.sq{position:absolute;width:90px;height:90px;border:5px solid rgba(160,230,240,.6);border-radius:18px;transform:rotate(30deg);right:6%;bottom:12%}
+.title{text-align:center;font-weight:500;font-size:clamp(2rem,6vw,3.3rem);margin-bottom:3rem}
+.row{display:flex;align-items:center;justify-content:center;gap:1.2rem;font:500 1.4rem "Montserrat",sans-serif;margin:1rem 0}
+.row svg{width:32px;height:32px;fill:var(--blue);flex:none}
+.soft h3{font-weight:700;font-size:1.7rem;margin:2.5rem 0 1rem}
+.studio-text{font:400 1.2rem/1.9 "Montserrat",sans-serif;max-width:1000px;margin:2rem auto 3rem}
+.studio-photo{width:min(100%,460px);margin:0 auto 2.5rem;background:#fff;padding:14px;border-radius:6px;box-shadow:0 16px 30px -14px rgba(0,0,0,.35)}
+.studio-photo img{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover}
+.after{font:500 1.25rem/1.8 "Montserrat",sans-serif;margin-top:3rem}
+
+
+footer{background:#0A6B8D;color:#fff;text-align:center;padding:1.3rem 1.5rem;font:500 1.05rem "Montserrat",sans-serif}
+footer a{color:#F5A742}
+.up{position:fixed;right:0;bottom:2.5rem;width:60px;height:60px;background:#5f7078;opacity:.85;border-radius:6px 0 0 6px;display:flex;align-items:center;justify-content:center;text-decoration:none}
+.up svg{width:26px;height:26px;stroke:#fff;stroke-width:3;fill:none}
+
+@media (max-width:980px){
+  .burger{display:block}
+  .hd nav{display:none;position:absolute;top:92px;left:0;right:0;background:#fff;box-shadow:0 10px 14px -8px rgba(0,0,0,.3);padding:1rem 1.5rem 1.5rem}
+  .hd nav.open{display:block}
+  .hd nav ul{flex-direction:column;gap:1.2rem}
+}
+@media (max-width:640px){
+  .logo{font-size:1.05rem}.dot{width:40px;height:40px}
+  .btn{padding:1.1rem 1.6rem;font-size:1rem;letter-spacing:.1em}
+  .row{font-size:1.15rem}.sq{display:none}
+}
+
+@media (max-width:1320px){.hd nav ul{gap:1.3rem}.hd nav a{font-size:1rem}.logo{font-size:1.1rem}}
+@media (max-width:1200px){
+  .burger{display:block}
+  .hd nav{display:none;position:absolute;top:92px;left:0;right:0;background:#fff;box-shadow:0 10px 14px -8px rgba(0,0,0,.3);padding:1rem 1.5rem 1.5rem}
+  .hd nav.open{display:block}
+  .hd nav ul{flex-direction:column;gap:1.2rem}
+}
+.modulo{max-width:620px;margin:0 auto;text-align:left}
+.modulo label{display:block;font-weight:600;margin:1rem 0 .3rem}
+.modulo input[type=email],.modulo textarea{width:100%;font:inherit;padding:.7rem;border:1px solid #888;border-radius:8px;background:#fff}
+.modulo label.ok{display:flex;gap:.7rem;align-items:flex-start;font-weight:400}
+.modulo .ok input{margin-top:.45rem}
+.modulo .btn{display:block;margin:2rem auto 0;border:0;cursor:pointer}
+
+.top{background:linear-gradient(rgba(255,255,255,.55),rgba(255,255,255,.6) 60%,#fff),url("/monet.jpg") center/cover;text-align:center;padding:5rem 1.5rem 4rem}
+.top h1{font-size:clamp(2rem,5vw,3.2rem);color:#1f2a30;max-width:900px;margin:0 auto}
+.top p{font-family:"Montserrat",sans-serif;color:#1f2a30;margin:1rem 0 0}
+.read{max-width:720px;margin:0 auto;padding:2rem 1.5rem 5rem}
+.read h2{font-size:1.6rem;font-weight:600;margin:2.8rem 0 1rem}
+.read p{line-height:1.85}
+.read sup{line-height:0}.read sup a{text-decoration:none;padding:0 .1em}
+.notes{background:#E9F1DC;border-radius:16px;padding:1.5rem 1.8rem;font-size:.95rem;margin-top:3rem;overflow-wrap:anywhere}
+.notes h2{margin:0 0 1rem;font-size:1.3rem}.notes ol{padding-left:1.2rem}
+.list{max-width:860px;margin:0 auto;padding:2rem 1.5rem 5rem}
+.item{display:grid;grid-template-columns:110px 1fr;gap:1.5rem;padding:2.2rem 0;border-bottom:2px solid #E9F1DC}
+.item time{font:300 2rem "Montserrat",sans-serif;color:#0A8196}
+.item h2{font-size:1.5rem;font-weight:600}.item h2 a{color:var(--head);text-decoration:none}
+.item p{margin:.6rem 0}
+@media(max-width:560px){.item{grid-template-columns:1fr;gap:.4rem}}
+@media(max-width:1320px){.hd nav ul{gap:1.3rem}.hd nav a{font-size:1rem}.logo{font-size:1.1rem}}
+@media(max-width:1200px){.burger{display:block}.hd nav{display:none;position:absolute;top:92px;left:0;right:0;background:#fff;box-shadow:0 10px 14px -8px rgba(0,0,0,.3);padding:1rem 1.5rem 1.5rem}.hd nav.open{display:block}.hd nav ul{flex-direction:column;gap:1.2rem}}
+</style>
+</head>
+<body id="top">
+<header class="hd">
+  <div class="hd-in">
+    <a class="logo" href="/"><span class="dot"></span>Dott. Tommaso Giachetti</a>
+    <button class="burger" aria-label="Apri il menu" aria-expanded="false" onclick="var n=document.getElementById('menu');var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o)"><span></span><span></span><span></span></button>
+    <nav id="menu" aria-label="Menu principale" onclick="this.classList.remove('open')">
+      <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/#chi-sono">Chi sono</a></li>
+        <li><a href="/prestazioni/">Prestazioni</a></li>
+        <li><a href="/online/">Online</a></li>
+        <li><a href="/scritti/" aria-current="page">Scritti</a></li>
+        <li><a href="/domande-frequenti/">Domande frequenti</a></li>
+        <li><a href="/contatti/">Contatti</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<div class="top"><h1>George Mead e Sigmund Freud: capire cos’è utile</h1><p>di Tommaso Giachetti, 2023</p></div>
+<article class="read">
+
+<p>Nel gennaio 1878 appare sul <em>The Popular Science Monthly</em> il saggio “Come render chiare le nostre idee”, quello che sarebbe divenuto lo scritto più celebre di Charles Sanders Peirce. Descrivendo come un «antico bijou» di cui è arrivata l’ora di disfarsi il criterio della chiarezza e della distinzione di Cartesio, per cui ci si doveva riferire all’introspezione per poter asserire il vero, diffidando da dogmi esterni, l’autore, che ritiene insufficiente anche lo sviluppo leibniziano di tale criterio, si propone di riporre la dottrina, che appesantisce le ricerche logiche da oltre due secoli, nel «nostro scrigno delle curiosità», per «indossare qualcosa di nuovo».</p>
+<p>Seguendo la distinzione fra conoscenze immediate (sensazioni) e conoscenze mediate (credenze), Peirce ricorre alla metafora del pensiero come «filo di melodia che corre attraverso la successione delle nostre sensazioni» per spiegare come si tratti di conoscenza mediata (anche da una dimensione temporale), a riprova delle difficoltà che il metodo cartesiano porta con sé. Ciò che ci interessa in questa sede è capire come rendere <em>chiare</em> le nostre idee, ossia, secondo la tradizione della logica classica, come definire un’idea in tal modo che non possa essere confusa per un’altra.</p>
+<p>Il criterio di verità che Peirce propone è la cosiddetta <em>massima pragmatica</em>, un elegante quanto semplice metodo per distinguere e quindi render chiare le nostre idee. Può essere così esposta: «Dobbiamo scendere al tangibile e al pratico (concepibile), per trovare la radice di ogni vera distinzione di pensiero per sottile che sia; e non vi è distinzione di significato per fine che sia, che possa consistere in altro che in una possibile differenza pratica». E così: «la nostra concezione degli effetti che gli oggetti della nostra concezione hanno è la totalità della nostra concezione dell’oggetto». Uno degli esempi che l’autore porta è il diverso significato che cattolici e protestanti assegnano al vino da messa: se per i primi è letteralmente il sangue di Cristo e per i secondi ne è solo metafora, per Peirce ciò non dovrebbe essere motivo di reciproca incomprensione, visto che in entrambi i casi le conseguenze pratiche, sia terrene che nell’aldilà, sono esattamente le stesse.</p>
+<p>Il presente scritto si pone l’ambizione di rintracciare il contributo che George Herbert Mead trae dalla massima pragmatica; e in secondo luogo di descrivere un possibile uso, anche inconscio, che Sigmund Freud ha fatto di tale regola.</p>
+<h2 id="mead">Mead</h2>
+<p>Nonostante in “Mente, sé e società” curiosamente non compaia mai il nome di Peirce, e la parola “pragmatismo” si trovi solo in una nota a piè di pagina, Mead contribuisce notevolmente alla tradizione pragmatista, in particolar modo attraverso lo sviluppo della semiotica di Peirce e del suo concetto di “risposta” come base della razionalità del significato.</p>
+<p>È importante considerare il periodo storico in cui il pragmatismo germoglia, completamente immerso nell’humus ideologico causato dallo straordinario impatto delle teorie di Darwin. Il grande progetto di superare, con gradazioni impercettibilmente fini, la frattura che separava l’uomo dagli animali era stato iniziato da Darwin, ma non completato, con la descrizione dei “gesti” come veicoli emotivi. Saranno queste idee a ispirare i successivi sviluppi delle teorie dei filosofi pragmatisti: la distanza che separava uomo e animale era stata colmata dal punto di vista delle scienze della natura, sembrava necessario adesso farlo dal punto di vista spirituale o cognitivo.</p>
+<p>Il libro di Mead si apre con la stessa impellente questione. La “conversazione fra gesti” che si osserva sia negli animali che negli esseri umani non sarebbe solo un effluvio emotivo, ma rappresenterebbe un principio di comunicazione complessa, che, interiorizzata dalla specie umana durante l’arco di millenni, avrebbe portato allo sviluppo del linguaggio articolato o “comunicazione significativa”. La differenza fra la conversazione di gesti che avviene in uno scontro fra cani e quella che avviene in un’interazione sociale fra esseri umani consiste nella possibilità dei secondi di anticipare quella che sarà la risposta dell’organismo di fronte a loro, e adattare le proprie scelte nel modo più intelligente possibile — un movimento che implica necessariamente una funzione autocosciente o riflessiva, ciò che in definitiva distingue la mente umana.</p>
+<p>All’interno di questa teoria non sembra esserci spazio per concezioni di tipo intrapsichico: anche la mente corrisponde ai simboli con cui può interagire, che non si collocano né all’interno né all’esterno dell’organismo, bensì coincidono con le risposte che evocano. Chi compie un gesto, se si tratta di comunicazione significativa, elicita nell’altro una risposta che deve necessariamente essere la stessa che evoca in sé. Usando le parole di Mead, «[il significato] nasce e risiede nell’ambito della relazione fra il gesto di un determinato organismo umano e il comportamento successivo di tale organismo in quanto indicato ad un altro organismo umano per mezzo di quel gesto [...], in tal modo il significato è dato o viene definito in termini di risposta». A questo punto pare lecito indicare l’impiego che l’autore fa della massima pragmatica: si identifica un processo simbolico che si manifesta solo e soltanto con la risposta <em>sul piano tangibile</em>.</p>
+<p>Quando Mead traccia le coordinate dei poli del suo apparato psichico, ritroviamo ancora una volta lo stesso meccanismo della conoscibilità a posteriori, a partire dagli effetti che un fatto provoca. Ci riferiamo alla dinamica del Me e dell’Io, le due istanze del Sé meadiano: la prima rappresenta l’introiezione degli atteggiamenti dell’altro generalizzato, cioè della società o della comunità in cui l’individuo si muove; la seconda corrisponde alla risposta che l’organismo dà di situazione in situazione. L’autore specifica che «l’“io” appare nella nostra esperienza con la memoria. È solo dopo aver agito che noi conosciamo ciò che abbiamo fatto; solo dopo aver parlato sappiamo ciò che abbiamo detto». Gli individui possono conoscere loro stessi solo a partire dall’osservazione delle loro risposte ai propri e altrui stimoli: è quindi impossibile fare affidamento su ideali, valori, idee su un piano astratto o meramente psichico; la differenza si manifesta e si decide sul piano delle risposte osservabili, le quali tuttavia hanno anche una “risultante sociale” che dà il là al prossimo gesto-risposta.</p>
+<h2 id="freud">Freud</h2>
+<p>Freud dà alle stampe nel 1904 “Psicopatologia della vita quotidiana”, una raccolta di “dimenticanze, lapsus, sbadataggini, superstizioni ed errori” che esemplifica in modo chiaro e semplice il metodo psicoanalitico: smascherare il reale significato nascosto di ciò che l’essere umano produce, potenzialmente a tutti i livelli. Questo volume si concentra su quei piccoli errori quotidiani che possono essere radunati sotto il nome di “atti mancati”, legittimando l’impiego della psicoanalisi nell’indagine dei fenomeni “normali” come quelli psicopatologici.</p>
+<p>Gli atti mancati rivelano il «materiale psichico non completamente represso e che, benché respinto dalla coscienza, ha ancora la possibilità di manifestarsi ed esprimersi», spesso approfittando di momenti di disattenzione della coscienza vigile. Fra gli innumerevoli esempi che l’autore riporta, molti provengono da esperienze personali, come quello del calamaio rotto: la sorella entra nello studio di Freud, esprime apprezzamento per tutti i soprammobili tranne che per un calamaio di marmo, dicendo che gliene serviva uno nuovo. Dopo che è uscita, Freud, di solito attentissimo ai suoi movimenti, urta involontariamente il calamaio, fracassandolo. Ci ragiona su e arriva alla conclusione che l’episodio costituisce un esempio perfetto di atto mancato: aveva colto nella sorella una possibilità che gli regalasse un calamaio nuovo, e rompendolo aveva voluto costringerla a mettere in pratica l’intenzione attribuitale.</p>
+<p>Ciò che ci interessa è il metodo che Freud impiega per attribuire le cause del suo gesto e degli atti mancati in generale. Se Freud avesse rotto volontariamente il calamaio, cosciente del suo desiderio di averne uno nuovo, non sarebbe cambiato assolutamente niente riguardo l’attribuzione di significato a tale azione. Benché la terapia psicoanalitica freudiana si proponga di mettere il soggetto nelle condizioni di conoscere le motivazioni inconsce delle sue azioni, a livello epistemologico la psicoanalisi non distingue tra azioni volontarie e involontarie, dato che entrambe significano lo stesso desiderio. Questo ragionamento sembra ricalcare quello della massima pragmatica, sostituendo l’idea di Peirce con il desiderio di Freud.</p>
+<p>Rileviamo però una sostanziale differenza. La massima pragmatica può essere utilizzata in modo biunivoco: posso osservare gli effetti per distinguere le idee, oppure osservare le idee per concepirne i possibili effetti. La psicoanalisi ci illumina invece solo in una direzione: partendo da comportamenti identici, attribuisce loro un medesimo desiderio originale, ma non permette di determinare quali comportamenti eliciterà un preciso desiderio, questo a causa della volatilità della scelta d’oggetto. Una differenza che si può rintracciare nella diversa collocazione che i due autori accordano al significato: se Peirce sembra “diffonderlo”, come una cosa che scaturisce fra le idee e i loro effetti, Freud relega il significato esclusivamente nel piano immaginario, attribuendogli quindi “esistenza propria” — difatti, considerata la sua autonomia, il desiderio può anche essere represso, almeno per un periodo e in limitate quantità.</p>
+<div class="notes"><h2>Note</h2>
+<p>Freud, Sigmund, <em>Psicopatologia della vita quotidiana</em> (1904), tr. it. di Cecilia Galassi, Roma, Newton Compton, 2008.</p>
+<p>Mead, George, <em>Mind, Self, and Society</em> (1934), tr. it. di Roberto Tettucci, <em>Mente, sé e società</em>, Firenze, Giunti, 2021.</p>
+<p>Peirce, Charles S., “How to Make Our Ideas Clear”, <em>The Popular Science Monthly</em> 12, 1878, ora in Peirce C.S., a cura di Bonfantini M.A., <em>Opere</em>, Milano, Bompiani, 2003.</p>
+<p>Sini, Carlo, <em>Il pragmatismo americano</em>, Bari, Laterza, 1972.</p>
+</div>
+<p><a href="/scritti/">Torna a tutti gli scritti</a></p>
+</article>
+<footer>Dott. Tommaso Giachetti, psicologo · Iscritto all’Ordine degli Psicologi del Piemonte n° 12150 · P.IVA 13288090015<br>© 2026 Tutti i diritti riservati. <a href="/privacy/">Privacy</a></footer>
+
+<a class="up" href="#top" aria-label="Torna su"><svg viewBox="0 0 24 24"><path d="M5 15l7-7 7 7"/></svg></a>
+
+</body>
+</html>

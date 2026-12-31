@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="canonical" href="https://tgiachetti.it/scritti/attenzione-e-social-network/">
+<title>Attenzione! I social media causano l’ADHD? | Tommaso Giachetti</title>
+<meta name="description" content="L’uso dei social network sta cambiando il modo in cui ci concentriamo?">
+<style>
+@font-face{font-family:"Montserrat";src:url("/fonts/montserrat.woff2") format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Open Sans";src:url("/fonts/opensans.woff2") format("woff2");font-weight:300 800;font-display:swap}
+:root{--blue:#05678F;--green:#E9F1DC;--head:#333;--text:#4d4d4d}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:100px}
+body{margin:0;font:400 1.1rem/1.7 "Open Sans",system-ui,sans-serif;color:var(--text);background:#fff}
+h1,h2,h3{font-family:"Montserrat",system-ui,sans-serif;color:var(--head);margin:0;line-height:1.2}
+a{color:#A8610F}
+.wrap{max-width:1180px;margin:0 auto;padding:0 1.5rem;position:relative}
+
+.hd{position:sticky;top:0;z-index:20;background:#fff;box-shadow:0 8px 14px -8px rgba(0,0,0,.3)}
+.hd-in{max-width:1500px;margin:0 auto;padding:0 1.5rem;height:92px;display:flex;align-items:center;justify-content:space-between}
+.logo{display:flex;align-items:center;gap:.9rem;text-decoration:none;font:600 1.3rem "Montserrat",sans-serif;color:#444}
+.dot{width:52px;height:52px;border-radius:50%;background:url("/monet.jpg") center/cover}
+.hd nav ul{list-style:none;margin:0;padding:0;display:flex;gap:2.1rem}
+.hd nav a{font:500 1.15rem "Montserrat",sans-serif;color:#666;text-decoration:none}
+.burger{display:none;background:none;border:0;padding:.5rem;cursor:pointer}
+.burger span{display:block;width:28px;height:3px;background:#555;margin:6px 0}
+
+.btn{display:inline-block;background:var(--blue);color:#fff;text-decoration:none;font:600 1.15rem/1.4 "Montserrat",sans-serif;letter-spacing:.14em;text-transform:uppercase;text-align:center;padding:1.2rem 3rem;border-radius:999px;box-shadow:0 14px 22px -10px rgba(5,103,143,.6)}
+.center{text-align:center;margin-top:3rem}
+
+.hero{min-height:calc(100vh - 92px);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:4rem 1.5rem 7rem;
+background:linear-gradient(rgba(255,255,255,.5) 0%,rgba(255,255,255,.5) 70%,#fff 100%),url("/monet.jpg") center/cover}
+.hero h1{font-size:clamp(2.5rem,7vw,4.2rem);font-weight:700;color:#1f2a30}
+.hero p{font:700 clamp(1.3rem,3.6vw,2.2rem) "Open Sans",sans-serif;color:#1f2a30;margin:1rem 0 2.5rem}
+
+.soft{position:relative;background:var(--green);padding:6rem 0 5rem;text-align:center;overflow:hidden}
+.soft::before{content:"";position:absolute;left:0;right:0;top:-1px;height:70px;background:#fff;border-radius:0 0 50% 50%/0 0 100% 100%}
+.sq{position:absolute;width:90px;height:90px;border:5px solid rgba(160,230,240,.6);border-radius:18px;transform:rotate(30deg);right:6%;bottom:12%}
+.title{text-align:center;font-weight:500;font-size:clamp(2rem,6vw,3.3rem);margin-bottom:3rem}
+.row{display:flex;align-items:center;justify-content:center;gap:1.2rem;font:500 1.4rem "Montserrat",sans-serif;margin:1rem 0}
+.row svg{width:32px;height:32px;fill:var(--blue);flex:none}
+.soft h3{font-weight:700;font-size:1.7rem;margin:2.5rem 0 1rem}
+.studio-text{font:400 1.2rem/1.9 "Montserrat",sans-serif;max-width:1000px;margin:2rem auto 3rem}
+.studio-photo{width:min(100%,460px);margin:0 auto 2.5rem;background:#fff;padding:14px;border-radius:6px;box-shadow:0 16px 30px -14px rgba(0,0,0,.35)}
+.studio-photo img{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover}
+.after{font:500 1.25rem/1.8 "Montserrat",sans-serif;margin-top:3rem}
+
+
+footer{background:#0A6B8D;color:#fff;text-align:center;padding:1.3rem 1.5rem;font:500 1.05rem "Montserrat",sans-serif}
+footer a{color:#F5A742}
+.up{position:fixed;right:0;bottom:2.5rem;width:60px;height:60px;background:#5f7078;opacity:.85;border-radius:6px 0 0 6px;display:flex;align-items:center;justify-content:center;text-decoration:none}
+.up svg{width:26px;height:26px;stroke:#fff;stroke-width:3;fill:none}
+
+@media (max-width:980px){
+  .burger{display:block}
+  .hd nav{display:none;position:absolute;top:92px;left:0;right:0;background:#fff;box-shadow:0 10px 14px -8px rgba(0,0,0,.3);padding:1rem 1.5rem 1.5rem}
+  .hd nav.open{display:block}
+  .hd nav ul{flex-direction:column;gap:1.2rem}
+}
+@media (max-width:640px){
+  .logo{font-size:1.05rem}.dot{width:40px;height:40px}
+  .btn{padding:1.1rem 1.6rem;font-size:1rem;letter-spacing:.1em}
+  .row{font-size:1.15rem}.sq{display:none}
+}
+
+@media (max-width:1320px){.hd nav ul{gap:1.3rem}.hd nav a{font-size:1rem}.logo{font-size:1.1rem}}
+@media (max-width:1200px){
+  .burger{display:block}
+  .hd nav{display:none;position:absolute;top:92px;left:0;right:0;background:#fff;box-shadow:0 10px 14px -8px rgba(0,0,0,.3);padding:1rem 1.5rem 1.5rem}
+  .hd nav.open{display:block}
+  .hd nav ul{flex-direction:column;gap:1.2rem}
+}
+.modulo{max-width:620px;margin:0 auto;text-align:left}
+.modulo label{display:block;font-weight:600;margin:1rem 0 .3rem}
+.modulo input[type=email],.modulo textarea{width:100%;font:inherit;padding:.7rem;border:1px solid #888;border-radius:8px;background:#fff}
+.modulo label.ok{display:flex;gap:.7rem;align-items:flex-start;font-weight:400}
+.modulo .ok input{margin-top:.45rem}
+.modulo .btn{display:block;margin:2rem auto 0;border:0;cursor:pointer}
+
+.top{background:linear-gradient(rgba(255,255,255,.55),rgba(255,255,255,.6) 60%,#fff),url("/monet.jpg") center/cover;text-align:center;padding:5rem 1.5rem 4rem}
+.top h1{font-size:clamp(2rem,5vw,3.2rem);color:#1f2a30;max-width:900px;margin:0 auto}
+.top p{font-family:"Montserrat",sans-serif;color:#1f2a30;margin:1rem 0 0}
+.read{max-width:720px;margin:0 auto;padding:2rem 1.5rem 5rem}
+.read h2{font-size:1.6rem;font-weight:600;margin:2.8rem 0 1rem}
+.read p{line-height:1.85}
+.read sup{line-height:0}.read sup a{text-decoration:none;padding:0 .1em}
+.notes{background:#E9F1DC;border-radius:16px;padding:1.5rem 1.8rem;font-size:.95rem;margin-top:3rem;overflow-wrap:anywhere}
+.notes h2{margin:0 0 1rem;font-size:1.3rem}.notes ol{padding-left:1.2rem}
+.list{max-width:860px;margin:0 auto;padding:2rem 1.5rem 5rem}
+.item{display:grid;grid-template-columns:110px 1fr;gap:1.5rem;padding:2.2rem 0;border-bottom:2px solid #E9F1DC}
+.item time{font:300 2rem "Montserrat",sans-serif;color:#0A8196}
+.item h2{font-size:1.5rem;font-weight:600}.item h2 a{color:var(--head);text-decoration:none}
+.item p{margin:.6rem 0}
+@media(max-width:560px){.item{grid-template-columns:1fr;gap:.4rem}}
+@media(max-width:1320px){.hd nav ul{gap:1.3rem}.hd nav a{font-size:1rem}.logo{font-size:1.1rem}}
+@media(max-width:1200px){.burger{display:block}.hd nav{display:none;position:absolute;top:92px;left:0;right:0;background:#fff;box-shadow:0 10px 14px -8px rgba(0,0,0,.3);padding:1rem 1.5rem 1.5rem}.hd nav.open{display:block}.hd nav ul{flex-direction:column;gap:1.2rem}}
+</style>
+</head>
+<body id="top">
+<header class="hd">
+  <div class="hd-in">
+    <a class="logo" href="/"><span class="dot"></span>Dott. Tommaso Giachetti</a>
+    <button class="burger" aria-label="Apri il menu" aria-expanded="false" onclick="var n=document.getElementById('menu');var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o)"><span></span><span></span><span></span></button>
+    <nav id="menu" aria-label="Menu principale" onclick="this.classList.remove('open')">
+      <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/#chi-sono">Chi sono</a></li>
+        <li><a href="/prestazioni/">Prestazioni</a></li>
+        <li><a href="/online/">Online</a></li>
+        <li><a href="/scritti/" aria-current="page">Scritti</a></li>
+        <li><a href="/domande-frequenti/">Domande frequenti</a></li>
+        <li><a href="/contatti/">Contatti</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<div class="top"><h1>Attenzione! I social media causano l’ADHD?</h1><p>di Tommaso Giachetti, 2020</p></div>
+<article class="read">
+
+<p>Quante volte capita di distrarsi da un compito per controllare il telefono, o di accorgersi che è passata un’ora senza essersene resi conto? Durante gli studi in psicologia mi sono chiesto se questa sensazione, sempre più diffusa, avesse un fondamento scientifico: l’uso dei social network sta davvero cambiando il modo in cui riusciamo a concentrarci? Ho provato a rispondere passando in rassegna la letteratura scientifica sul tema.</p>
+<h2 id="distrarsi-sul-momento">Distrarsi sul momento</h2>
+<p>Il primo effetto, il più intuitivo, riguarda ciò che succede mentre stiamo facendo qualcosa. Le interruzioni provocate da una chiamata sul cellulare possono ritardare il completamento di un compito fino a quattro volte<sup><a id="r1" href="#n1">1</a></sup>; ricevere una notifica mentre siamo concentrati peggiora la performance quasi quanto rispondere davvero alla chiamata, anche se non tocchiamo il telefono<sup><a id="r2" href="#n2">2</a></sup>. E non serve nemmeno interagire con il dispositivo: la sola presenza visibile dello smartphone accanto a noi, spento o silenzioso, è sufficiente a sottrarre risorse cognitive al compito che stiamo svolgendo: e l’effetto è più marcato in chi ha un rapporto di maggiore dipendenza dal proprio telefono<sup><a id="r3" href="#n3">3</a></sup>.</p>
+<p>Anche l’ambiente di studio conta: chi ha più dispositivi attorno mentre studia tende a usare meno strategie efficaci, ha una media voti più bassa e si distrae, in media, dopo circa sei minuti<sup><a id="r4" href="#n4">4</a></sup>.</p>
+<h2 id="pesci-rossi-quanto-dura-davvero-la-nostra-attenzione">“Pesci rossi”: quanto dura davvero la nostra attenzione</h2>
+<p>Nel 2015 Microsoft ha pubblicato un report, discusso e citato spesso, secondo cui la capacità di attenzione sarebbe scesa, tra il 2000 e il 2013, da 12 a 8 secondi, un secondo in meno di quella, proverbiale, di un pesce rosso<sup><a id="r5" href="#n5">5</a></sup>. Il dato colpisce, ma nel report emerge un quadro più sfumato: chi usa di più le nuove tecnologie mostra sì un calo dell’attenzione sostenuta nel tempo, ma anche picchi di concentrazione più intensi nel breve periodo, come se si fosse adattato a un contesto fatto di stimoli brevi e frequenti. E soprattutto, secondo lo stesso report, non tutto l’uso è uguale: chi ne fa un uso moderato ottiene risultati migliori — in attenzione, coinvolgimento emotivo, capacità di elaborare le informazioni — di chi non usa affatto queste tecnologie; ma chi ne fa un uso intenso ottiene risultati fino a tre volte peggiori rispetto agli utilizzatori moderati.</p>
+<h2 id="non-solo-distrazione-il-legame-con-ladhd">Non solo distrazione: il legame con l’ADHD</h2>
+<p>Diversi studi hanno indagato la relazione tra uso delle tecnologie digitali e sintomi da disturbo da deficit di attenzione (ADHD). Un ampio studio longitudinale su adolescenti ha misurato l’uso di quattordici diverse attività digitali nell’arco di due anni, trovando che chi le praticava tutte aveva più del doppio delle probabilità di manifestare sintomi ADHD rispetto a chi non ne praticava nessuna<sup><a id="r6" href="#n6">6</a></sup>. Uno studio condotto in Cina su oltre settemila adolescenti ha trovato una relazione simile con il tempo speso a giocare al cellulare<sup><a id="r7" href="#n7">7</a></sup>.</p>
+<p>Va detto che la direzione della relazione resta incerta: potrebbe essere che l’uso eccessivo di social media favorisca l’insorgenza dei sintomi, ma è altrettanto plausibile che siano le persone già predisposte all’ADHD a cercare, nei continui stimoli offerti dai social media, una forma di auto-regolazione. Un dato incoraggiante arriva da un caso clinico: in un bambino di nove anni con diagnosi di ADHD, undici mesi di riduzione del tempo davanti agli schermi hanno portato a una remissione tale dei sintomi da rendere la diagnosi non più applicabile<sup><a id="r8" href="#n8">8</a></sup>.</p>
+<h2 id="multitasking-fare-più-cose-insieme-farle-peggio">Multitasking: fare più cose insieme, farle peggio</h2>
+<p>Un capitolo a parte merita il multitasking mediatico: l’abitudine, oggi diffusissima, di usare più schermi o più applicazioni contemporaneamente. Contrariamente a quanto si potrebbe pensare, chi è abituato al multitasking non ottiene risultati migliori nei compiti che richiedono di alternare due attività: anzi, tende a farsi distrarre più facilmente da stimoli irrilevanti<sup><a id="r9" href="#n9">9</a></sup>. Le tecniche di neuroimaging confermano il quadro: durante compiti di attenzione sostenuta, i “forti” multitasker mostrano un’attività più intensa nella corteccia prefrontale, segno di uno sforzo cognitivo maggiore, pur ottenendo performance peggiori<sup><a id="r10" href="#n10">10</a></sup>.</p>
+<h2 id="cosa-possiamo-fare">Cosa possiamo fare</h2>
+<p>Il quadro che emerge non è quello di una condanna netta della tecnologia, né quello opposto di un allarmismo ingiustificato. L’uso problematico delle tecnologie digitali (nei momenti sbagliati, in multitasking, per troppo tempo consecutivo) sembra avere un impatto reale e misurabile sulla nostra capacità di attenzione. Un uso moderato e consapevole, al contrario, non sembra dannoso, e in alcuni casi risulta persino benefico.</p>
+<p>Due indicazioni pratiche, tra le più solide emerse dalla letteratura, meritano di essere ricordate. La prima: evitare lo smartphone nelle ore serali, prima di dormire: uno studio sperimentale ha mostrato che togliere il telefono agli adolescenti a partire dalle 21 migliora la loro capacità di mantenere l’attenzione il giorno successivo<sup><a id="r11" href="#n11">11</a></sup>. La seconda: limitare per quanto possibile il multitasking, per abituare la mente a non cedere subito allo stimolo più immediatamente gratificante.</p>
+<p>Più in generale, sembra emergere il bisogno di una vera e propria educazione digitale, rivolta non solo ai più giovani, ma anche a chi li accompagna: genitori e insegnanti. Non si tratta di demonizzare gli strumenti che usiamo ogni giorno, ma di imparare a riconoscere quando il loro uso comincia a costarci più di quanto ci offre.</p>
+<div class="notes"><h2>Note</h2>
+<ol type="1">
+<li id="n1"><p>Luis Leiva, Matthias Böhmer, Sven Gehring, Antonio Krüger, <em>Back to the app: the costs of mobile application interruptions</em>, MobileHCI, 2012.</p></li>
+<li id="n2"><p>Cary Stothart, Ainsley Mitchum, Courtney Yehnert, <em>The attentional cost of receiving a cell phone notification</em>, «Journal of Experimental Psychology: Human Perception and Performance», 41(4), 2015.</p></li>
+<li id="n3"><p>Adrian F. Ward, Kristen Duke, Ayelet Gneezy, Maarten W. Bos, <em>Brain drain: The mere presence of one’s own smartphone reduces available cognitive capacity</em>, «Journal of the Association for Consumer Research», 2(2), 2017.</p></li>
+<li id="n4"><p>Larry D. Rosen, L. Mark Carrier, Nancy A. Cheever, <em>Facebook and texting made me do it: Media-induced task-switching while studying</em>, «Computers in Human Behavior», 29(3), 2013.</p></li>
+<li id="n5"><p>Microsoft, <em>Attention Spans Report</em>, primavera 2015.</p></li>
+<li id="n6"><p>Chaelin K. Ra et al., <em>Association of digital media use with subsequent symptoms of attention-deficit/hyperactivity disorder among adolescents</em>, «Jama», 320(3), 2018.</p></li>
+<li id="n7"><p>Fang Zheng et al., <em>Association between mobile phone use and inattention in 7102 Chinese adolescents</em>, «BMC Public Health», 14, 2014.</p></li>
+<li id="n8"><p>Gadi Lissak, <em>Adverse physiological and psychological effects of screen time on children and adolescents</em>, «Environmental Research», 164, 2018.</p></li>
+<li id="n9"><p>Eyal Ophir, Clifford Nass, Anthony D. Wagner, <em>Cognitive control in media multitaskers</em>, «Proceedings of the National Academy of Sciences», 106(37), 2009.</p></li>
+<li id="n10"><p>Mona Moisala et al., <em>Media multitasking is associated with distractibility and increased prefrontal activity in adolescents and young adults</em>, «NeuroImage», 134, 2016.</p></li>
+<li id="n11"><p>André Perrault et al., <em>Reducing the use of screen electronic devices in the evening class attenuates their effects on sleep</em>, 2019.</p></li>
+</ol>
+<p>Questo articolo è tratto dalla tesi di laurea triennale dell’autore, “Attenzione! I social media causano l’ADHD?: una revisione della letteratura”, Università degli Studi di Firenze, 2020.</p>
+</div>
+<p><a href="/scritti/">Torna a tutti gli scritti</a></p>
+</article>
+<footer>Dott. Tommaso Giachetti, psicologo · Iscritto all’Ordine degli Psicologi del Piemonte n° 12150 · P.IVA 13288090015<br>© 2026 Tutti i diritti riservati. <a href="/privacy/">Privacy</a></footer>
+
+<a class="up" href="#top" aria-label="Torna su"><svg viewBox="0 0 24 24"><path d="M5 15l7-7 7 7"/></svg></a>
+
+</body>
+</html>
